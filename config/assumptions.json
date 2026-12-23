@@ -1,0 +1,15 @@
+{
+  "_note": "Every value is a PLACEHOLDER so the pipeline can run. Each needs a source or a reasoned replacement. Currency: USD (matches M5 prices).",
+  "gross_margin": {"FOODS": 0.25, "HOUSEHOLD": 0.35, "HOBBIES": 0.40},
+  "gross_margin_range": {"FOODS": [0.18, 0.32], "HOUSEHOLD": [0.28, 0.42], "HOBBIES": [0.33, 0.47]},
+  "promotion_budget_share_of_baseline_revenue": 0.03,
+  "service_time_minutes_per_order": 4,
+  "target_max_avg_wait_minutes": 5,
+  "staff_cost_per_hour_usd": 12,
+  "starting_stock_multiplier": 1.1,
+  "hourly_capacity_multiplier_of_baseline_peak": 1.5,
+  "late_delivery_cost_share_of_order_value": 0.05,
+  "intraday_curve": "evening_peak (to be defined in simulation/)",
+  "event_day_demand_scenarios": [0.7, 1.0, 1.5, 2.0, 3.0],
+  "discount_depth_supported_range": [0.0, 0.20]
+}

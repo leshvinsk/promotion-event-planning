@@ -1,0 +1,10 @@
+cat_id,price_bin,lift,payback@15%,payback@25%,payback@35%,payback@45%,payback@60%,breakeven_margin
+FOODS,3 up to 10% off,1.082,0.18,0.44,0.7,0.96,1.35,0.47
+FOODS,4 10 to 20% off,1.328,0.04,0.23,0.43,0.63,0.92,0.64
+FOODS,5 over 20% off,1.204,-0.06,0.03,0.12,0.22,0.36,1.29
+HOBBIES,3 up to 10% off,1.117,0.16,0.36,0.56,0.76,1.06,0.57
+HOBBIES,4 10 to 20% off,1.303,0.01,0.06,0.11,0.16,0.23,never
+HOBBIES,5 over 20% off,0.983,-0.09,0.02,0.12,0.23,0.38,1.2
+HOUSEHOLD,3 up to 10% off,1.171,0.29,0.63,0.97,1.31,1.82,0.36
+HOUSEHOLD,4 10 to 20% off,1.125,0.04,0.08,0.13,0.17,0.24,never
+HOUSEHOLD,5 over 20% off,0.953,-0.05,-0.01,0.03,0.07,0.13,never

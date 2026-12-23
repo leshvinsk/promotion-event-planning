@@ -1,0 +1,39 @@
+{
+  "raw_rows": {
+    "calendar": 1969,
+    "sales": 30490,
+    "sell_prices": 6841121,
+    "day_columns": 1941
+  },
+  "weeks_full": 277,
+  "days_dropped_partial_week": 2,
+  "dims": {
+    "items": 3049,
+    "stores": 10,
+    "item_store_pairs": 30490,
+    "categories": 3,
+    "departments": 7
+  },
+  "price_rows_matched": 6688671,
+  "price_rows_unmatched": 152450,
+  "priced_item_store_weeks": 6688671,
+  "share_weeks_without_price": 0.208,
+  "units_in_weeks_without_price": 0,
+  "share_zero_unit_item_store_weeks": 0.3974,
+  "discount_depth": {
+    "share_ge_5pct": 0.0852,
+    "share_ge_10pct": 0.0393,
+    "share_ge_20pct": 0.0083,
+    "share_ge_30pct": 0.0024,
+    "max": 0.999
+  },
+  "checks": {
+    "weekly_units_equal_daily_units": true,
+    "fact_rows_equal_pairs_x_weeks": true,
+    "no_duplicate_item_store_week": true,
+    "no_negative_units": true,
+    "no_nonpositive_prices": true,
+    "daily_table_units_equal_raw": true
+  },
+  "runtime_seconds": 16.5
+}
