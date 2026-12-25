@@ -4,12 +4,17 @@ Raw M5 files -> core tables:
   dim_date, dim_item, dim_store, fact_item_store_week, fact_daily_category_store
 plus a data quality report. Mirrors the PRD steps: ingest, clean, model, derive, flag, validate.
 """
-import json, sys, time
+import json
+import os
+import sys
+import time
 import numpy as np, pandas as pd
 
-RAW = sys.argv[1] if len(sys.argv) > 1 else "/mnt/user-data/uploads"
+RAW = sys.argv[1] if len(sys.argv) > 1 else "data/raw"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "data/processed"
 t0 = time.time()
+os.makedirs(OUT, exist_ok=True)
+os.makedirs("docs", exist_ok=True)
 report = {}
 
 # ---------- 1. Ingest ----------
