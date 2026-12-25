@@ -5,6 +5,7 @@
 # Promotion Event Planning
 
 [![CI](https://github.com/leshvinsk/promotion-event-planning/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/leshvinsk/promotion-event-planning/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A consulting-style case study that asks whether retail discounts actually pay for themselves. It follows one question from raw data to a decision: data engineering on Databricks, analysis in SQL and Power BI, then modeling and optimization in Python.
 
@@ -21,7 +22,7 @@ A consulting-style case study that asks whether retail discounts actually pay fo
 - [Quality Checks](#quality-checks)
 - [Project Status](#project-status)
 - [Data Source and Attribution](#data-source-and-attribution)
-- [Copyright](#copyright)
+- [License](#license)
 
 ## Overview
 
@@ -181,10 +182,10 @@ This project uses the M5 Forecasting - Accuracy competition data (Walmart unit s
 - Changes: cleaned, reshaped and aggregated by this code. Only summary results and charts are included.
 - Not affiliated with or endorsed by Walmart, Kaggle or the competition organisers.
 
-## Copyright
+## License
 
-Copyright (c) 2026 Leshvin Surish Kumar. All rights reserved.
+This project is licensed under the [MIT License](LICENSE).
 
-This repository is public so the work can be read and reviewed. No license is granted to use, copy, modify or distribute
-the code or written content without written permission. This does not apply to the M5 data, which is not included here
-and is covered by its own terms.
+Copyright (c) 2026 leshvinsk
+
+The M5 data is not included here and remains subject to its own terms.
